@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://flashboost.ca/sitemap.xml
