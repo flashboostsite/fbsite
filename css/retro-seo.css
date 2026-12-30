@@ -1,1 +1,26 @@
 :root{--cream:#f8edcf;--ink:#202b2b;--red:#b83a2a;--teal:#245b60;--gold:#edc15d}*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font:17px/1.6 Georgia,serif}header,main,footer{padding:1.2rem max(5vw,calc((100vw - 1120px)/2))}header{display:flex;align-items:center;justify-content:space-between;gap:1rem;border-bottom:3px solid;flex-wrap:wrap}nav a{margin-right:1rem}a{color:#185457}h1,h2,h3,.cta,.brand{font-family:Impact,'Arial Black',sans-serif;line-height:1.12;letter-spacing:.02em}h1{font-size:clamp(2.5rem,6vw,5rem);margin:.3em 0}h2{font-size:clamp(1.6rem,4vw,2.5rem)}.hero{display:grid;grid-template-columns:1.2fr 1fr;align-items:center;gap:2rem;padding:2rem 0}.hero img{width:100%;height:auto}.price{font-size:2rem;font-weight:bold}.cta{display:inline-block;background:var(--red);color:#fff;text-decoration:none;padding:.9rem 1.2rem;border:3px solid var(--ink);box-shadow:4px 4px var(--ink);font-size:1.35rem}.strip{background:var(--teal);color:white;padding:1rem;text-align:center;font-weight:bold;border:3px solid var(--ink)}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}.panel{border:2px solid;padding:1rem;background:#fff5da;box-shadow:3px 3px var(--ink)}.panel img,.map{max-width:100%;height:auto}.areas a{display:inline-block;margin:.3rem .6rem .3rem 0}footer{background:var(--ink);color:var(--cream)}footer a{color:var(--cream)}.mobile{display:none}details{border-bottom:1px solid;padding:.7rem 0}summary{cursor:pointer}a:focus-visible{outline:3px solid #b83a2a;outline-offset:4px}@media(max-width:650px){.hero{grid-template-columns:1fr;gap:0}.hero img{max-width:320px;margin:auto}.mobile{display:block;position:fixed;bottom:0;left:0;right:0;text-align:center;z-index:5;box-shadow:none}body{padding-bottom:65px}}
+/* Vintage service-area advertisement — no individual cards */
+.coverage-poster{position:relative;margin:3rem 0;padding:2.5rem clamp(1rem,4vw,3rem) 1.5rem;border-top:5px double var(--teal);border-bottom:5px double var(--teal);background:radial-gradient(ellipse at 78% 55%,#edc15d55,transparent 60%);isolation:isolate}
+.coverage-poster:before{content:"";position:absolute;inset:0;pointer-events:none;z-index:-1;background-image:radial-gradient(#245b60 0.7px,transparent 0.8px);background-size:6px 6px;opacity:.055;mask-image:linear-gradient(90deg,transparent 35%,black)}
+.coverage-heading{text-align:center;max-width:740px;margin:0 auto 2rem}
+.coverage-kicker,.coverage-label{font:800 .76rem/1.4 Arial,sans-serif;letter-spacing:.16em;color:var(--teal)}
+.coverage-heading h2{font-size:clamp(2.8rem,6vw,5rem);text-transform:uppercase;line-height:.96;margin:.45rem 0 .7rem;letter-spacing:.015em}
+.coverage-heading h2 em{color:var(--red);font-style:italic;display:inline-block;transform:rotate(-3deg)}
+.coverage-heading p{margin:.8rem auto;max-width:36rem}
+.coverage-layout{display:grid;grid-template-columns:1fr 1.2fr;align-items:center;gap:clamp(1rem,4vw,3rem)}
+.coverage-label{margin:0 0 .6rem}
+.coverage-cities{list-style:none;padding:0;margin:0}
+.coverage-cities li{padding:.65rem 0;border-bottom:1px dashed #245b6066}
+.coverage-cities li:last-child{border-bottom:0}
+.coverage-cities a{display:flex;align-items:center;justify-content:space-between;gap:1rem;font:clamp(1.7rem,3.5vw,2.8rem)/1.1 Impact,'Arial Black',sans-serif;letter-spacing:.015em;text-transform:uppercase;color:var(--teal);text-decoration:none}
+.coverage-cities a span{font:700 1.3rem Arial,sans-serif;color:var(--red)}
+.coverage-cities a:hover,.coverage-cities a:focus-visible{color:var(--red);text-decoration:underline;text-underline-offset:.15em}
+.coverage-cities small{display:block;font-size:.8rem;line-height:1.5;margin-top:.3rem}
+.coverage-map{margin:0;text-align:center}
+.coverage-map img{display:block;width:100%;height:auto;mix-blend-mode:multiply}
+.coverage-map figcaption{font:800 .72rem/1.4 Arial,sans-serif;letter-spacing:.13em;text-transform:uppercase;margin-top:.7rem;color:var(--teal)}
+.coverage-extra{text-align:center;border-top:1px solid #245b6066;margin-top:1.6rem;padding-top:1rem}
+.coverage-extra strong{font:italic 1.6rem Impact,'Arial Black',sans-serif;color:var(--red)}
+.coverage-extra p{margin:.3rem 0;font-weight:bold}
+.coverage-extra a{font-size:.9rem}
+@media(max-width:650px){.coverage-poster{margin:2rem 0;padding:1.7rem .5rem 1rem}.coverage-layout{grid-template-columns:1fr}.coverage-heading{margin-bottom:1.4rem}.coverage-map img{max-width:500px;margin:auto}.coverage-cities small{font-size:.82rem}}
